@@ -16,6 +16,7 @@ npm i
 
 Step 2. Running the Application
 
+cd ..
 npm run dev
 
 ## API Endpoints
